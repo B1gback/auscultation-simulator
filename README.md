@@ -79,4 +79,6 @@ $env:AUS_SELFTEST="$PWD\selftest.txt"; .\dist\心肺听诊模拟系统.exe   # �
 
 ## 许可
 
-仅供学习与教学使用。
+源码基于 [MIT 许可证](LICENSE) 开源，详见 [LICENSE](LICENSE)。
+
+软件内置的听诊音均由程序参数化合成，仅供学习与教学使用，不能作为临床诊断依据。
