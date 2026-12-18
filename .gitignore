@@ -1,0 +1,23 @@
+# 生成物（运行 tools/build_sounds.py 与 PyInstaller 可重新生成）
+sounds/
+build/
+dist/
+preview/
+*.spec
+build.log
+*.log
+
+# 自检 / 临时输出
+__pycache__/
+*.pyc
+audiotest.txt
+guitest.txt
+layout.txt
+render.txt
+selftest.txt
+
+# 编辑器
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
